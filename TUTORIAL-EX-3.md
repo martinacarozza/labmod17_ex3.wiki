@@ -15,8 +15,8 @@ MODELLAZIONE VASCA
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/15.buco.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/16.inset.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/16.inset.PNG)
-https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/18.buco%20fatto%2C%20elimino%20facce%20e%20crease%201.PNG
-https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/19.seleziono%20bordi%20e%20unisco%20con%20bridge.PNG
-https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/20.buco%20laterale.PNG
-https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/22.PNG
-https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/23.PNG
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/18.buco%20fatto%2C%20elimino%20facce%20e%20crease%201.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/19.seleziono%20bordi%20e%20unisco%20con%20bridge.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/20.buco%20laterale.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/22.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/23.PNG)
