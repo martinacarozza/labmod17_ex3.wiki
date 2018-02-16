@@ -1,4 +1,4 @@
-MODELLAZIONE VASCA
+### MODELLAZIONE VASCA
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/1.PNG)
 Inizio la modellazione con un box che ricalca le dimensioni massime della vasca
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/2.PNG)
@@ -28,5 +28,8 @@ Elimino le due facce ottagonali interna ed esterna e metto crease 1.0 sui bordi 
 Unisco i due poligoni con bridge
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/20.buco%20laterale.PNG)
 Nello stesso modo creo il buco laterale senza bucare l'esterno.
+
+
+### MODELLAZIONE LAVABO
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/22.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/23.PNG)
