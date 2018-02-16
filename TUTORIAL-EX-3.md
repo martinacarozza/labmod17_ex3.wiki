@@ -1,3 +1,33 @@
+### MODELLAZIONE LAVABO
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/1.PNG)
+Inserisco disegni tecnici di riferimento
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/2%20modello%20sulla%20base%20dei%20tecnici.PNG)
+Ricalco con un box le dimensioni massime del lavandino
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/3.PNG)
+Inserendo due loop e scalandoli nel prospetto ricreo la forma della sezione del lavandino
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/4%20inset%20faccia%20sopra.PNG)
+trascino la faccia superiore verso l'interno fino alla parte più bassa (fino al buco) e la scalo 
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/5aggiunta%20loop%20interno%2Bcrease.PNG)
+Inserisco loop nella cavità interna e scalandoli raggiungo la forma desiderata
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/7%20aggiunta%20loop.PNG)
+Inserisco loop in prossimità degli angoli per mantener la forma del lavandino
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/8%20scalo%20verso%20dentro%20vertici%20esterni%20per%20smussare%20lati.PNG)
+Scalo i vertici agli angoli verso l'interno per smussarli 
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10%20sposto%20pezzi%20di%20loop%20convergenti%20nel%20centro%20per%20ricreare%20la%20struttura%20del%20cerchio.PNG)
+Sposto gli edge dei loop convergenti nel centro in modo da ricreare un quadrato tagliato in 4 parti per ricreare la struttura per costruire il foro.
+
+COSTRUZIONE FORO
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.2%20buco.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.3%20buco%20chamfer.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.4%20inset.PNG)
+Con inset seleziono la faccia ottagonale, la stringo e la abbasso fino al buco più basso
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.5.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.6.PNG)
+![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.7%20inserisco%20loop%20sul%20fondo%20per%20ricreare%20il%20quadrato%20e%20congiungere%20buco.PNG) 
+
+
+
+
 ### MODELLAZIONE VASCA
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/1.PNG)
 Inizio la modellazione con un box che ricalca le dimensioni massime della vasca
@@ -28,8 +58,6 @@ Elimino le due facce ottagonali interna ed esterna e metto crease 1.0 sui bordi 
 Unisco i due poligoni con bridge
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/20.buco%20laterale.PNG)
 Nello stesso modo creo il buco laterale senza bucare l'esterno.
-
-
-### MODELLAZIONE LAVABO
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/22.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20vasca/23.PNG)
+
