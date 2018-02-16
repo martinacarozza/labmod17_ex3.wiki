@@ -22,8 +22,11 @@ COSTRUZIONE FORO
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.4%20inset.PNG)
 Con inset seleziono la faccia ottagonale, la stringo e la abbasso fino al buco più basso
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.5.PNG)
+Di nuovo con inset stringo la faccia ottagonale
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.6.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex3/blob/master/img/tutorial/tutorial%20ex3/10.7%20inserisco%20loop%20sul%20fondo%20per%20ricreare%20il%20quadrato%20e%20congiungere%20buco.PNG) 
+Sulla parte inferiore del lavabo ripeto la costruzione per creare il foro e creo una faccia ottagonale delle stesse dimensioni del foro più piccolo alla quale andrò poi a connetterla.
+Una volta realizzato elimino le facce dei due ottagoni, imposto gli edges a crease 1.0 e con bridge connetto tutti i lati.
 
 
 
